@@ -180,17 +180,12 @@ were cracked within seconds using a standard dictionary attack (`rockyou.txt`):
 Despite encryption being present, trivially weak passwords rendered the
 protection ineffective, exposing confidential patient medical data.
 
-![john executable setup](john-exe-file.png)
-![johnny GUI](johny.png)
-![password crack process](pass-crack.png)
-![pdf cracked result](pdfcracked.png)
-![pm2 crack attempt](pm2.png)
-![pm2 crack result](pm2passcrack.png)
+
 ![pdf password cracked confirmation](w4-pdfpasscracked.png)
 ![report 1 opened](w4-rep1pdf.png)
 ![report 2 opened](w4-rep2pdf.png)
 ![report 3 opened](w4-rep3pdf.png)
-![cracking evidence](rep-ss.png)
+
 
 ---
 
