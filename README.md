@@ -56,7 +56,7 @@ target before any active testing began.
 
 ![whois](w4-whois.png)
 ![nslookup](w4-nslookup.png)
-![curl headers](w4-curl.png)
+![curl headers](w4curl.png)
 ![wafw00f](w4-waoof.png)
 ![dnsrecon](w4-dnsrecon.png)
 ![gobuster](w4-gobuster.png)
